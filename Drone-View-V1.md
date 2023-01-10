@@ -1,4 +1,4 @@
-The `DroneArgs` class includes several graphics settings for a video.
+This wiki page explains the graphics settings in `DroneArgs` for generating videos from a drone's perspective.
 
 <br>
 
