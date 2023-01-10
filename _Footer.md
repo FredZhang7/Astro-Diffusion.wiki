@@ -1,1 +1,1 @@
-If you find this project helpful or you find it useful in any way, please consider starring it. This will help others discover the project, and I'll be encouraged to keep it updated and maintain it. Thanks in advance!
+If you find this project helpful or you find it useful in any way, please consider starring it. This will help others discover the project, and I'll be encouraged to keep it updated and maintain it. Thanks in advance! 😇
