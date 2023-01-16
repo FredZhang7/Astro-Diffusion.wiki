@@ -26,7 +26,7 @@ Examples include `"1.01"` and `"abs(sin(t))+0.01"`
 ### Zoom Mode (str)
 The direction in which the image is zoomed in
 
-Options include `"top-left"`, `"top-right"`, `"bottom-left"`, `"bottom-right"`, `"mid-left"`, `"mid-right"`, `"top-mid"`, `"bottom-mid"`, and `"random"`
+Options include `"top-left"`, `"top-mid"`, `"top-right"`, `"bottom-left"`, `"bottom-mid"`, `"bottom-right"`, `"mid-left"`, `"mid-right"`, and `"random"`
 
 <br>
 
