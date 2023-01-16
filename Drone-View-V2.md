@@ -1,4 +1,16 @@
-This wiki page explains the graphics settings in `DroneArgs` for generating videos from a drone's perspective.
+This wiki page explains the video settings in `DroneArgs` for generating videos from a drone's perspective.
+
+### CFG Increase (float)
+Classifier Free Guidance scale increase for image-to-image generations
+
+Examples include `1.5` and `2`
+
+<br>
+
+### Blend Strength (int)
+Strength of image blending between frames
+
+Examples include `30` and `40`
 
 <br>
 
@@ -17,7 +29,7 @@ Options include `"top-left"`, `"top-right"`, `"bottom-left"`, `"bottom-right"`, 
 ### Fly Mode (str)
 Signals the drone to fly in a certain direction before colliding with large obstacles
 
-Options include `"over"`, `"left"`, `"right"`, and `"random"`
+Options include `"over"`, `"under"`, `"left"`, `"right"`, and `"random"`
 
 <br>
 
