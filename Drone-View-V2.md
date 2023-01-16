@@ -1,5 +1,7 @@
 This wiki page explains the video settings in `DroneArgs` for generating videos from a drone's perspective.
 
+<br>
+
 ### CFG Increase (float)
 Classifier Free Guidance scale increase for image-to-image generations
 
