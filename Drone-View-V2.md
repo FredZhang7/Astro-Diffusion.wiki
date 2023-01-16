@@ -80,6 +80,6 @@ Options include `"R-ESRGAN General 4x V3"`, `"R-ESRGAN General WDN 4x V3"`, `"R-
 <br>
 
 ### Frames (int)
-The total number of frames in the video and should be a multiple of the FPS
+The total number of frames in the video
 
 Examples include `400` and `2000`
