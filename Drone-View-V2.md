@@ -17,7 +17,9 @@ Examples include `30` and `40`
 <br>
 
 ### Zoom Factor (str)
-Can be a number or a function of the frame number such as `"1.01"` and `"abs(sin(t))+0.01"`
+Can be a number or a function of the frame number
+
+Examples include `"1.01"` and `"abs(sin(t))+0.01"`
 
 <br>
 
